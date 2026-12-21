@@ -2579,7 +2579,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3891fda3-71d9-49ad-b321-0bd52f19afaf")
-		(property "Reference" "B1"
+		(property "Reference" "BT1"
 			(at 187.198 105.156 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2687,7 +2687,7 @@
 		(instances
 			(project "DS3231"
 				(path "/3054a26c-491b-4a2c-bd9e-2e89ff40ccf1"
-					(reference "B1")
+					(reference "BT1")
 					(unit 1)
 				)
 			)
@@ -2704,7 +2704,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3af2efc1-b893-46ec-992b-76a6ab4d6726")
-		(property "Reference" "IC1"
+		(property "Reference" "U1"
 			(at 156.21 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2854,7 +2854,7 @@
 		(instances
 			(project "DS3231"
 				(path "/3054a26c-491b-4a2c-bd9e-2e89ff40ccf1"
-					(reference "IC1")
+					(reference "U1")
 					(unit 1)
 				)
 			)

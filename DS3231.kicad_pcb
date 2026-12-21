@@ -151,7 +151,7 @@
 		(at 148.35 103.4246 180)
 		(descr "SOIC, 16 Pin (JEDEC MS-013AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_wide-rw/rw_16.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOIC SO")
-		(property "Reference" "IC1"
+		(property "Reference" "U1"
 			(at -0.1 -4.3754 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2811,7 +2811,7 @@
 		(at 148.6 102.82 180)
 		(descr "http://www.keyelco.com/product-pdf.cfm?p=777")
 		(tags "Keystone type 3000 coin cell retainer")
-		(property "Reference" "B1"
+		(property "Reference" "BT1"
 			(at 0 8 0)
 			(layer "B.SilkS")
 			(uuid "5d0fb214-fcdb-498b-95ac-bb40f13e5650")
