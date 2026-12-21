@@ -4,9 +4,9 @@
 [![KiCad 10](https://img.shields.io/badge/KiCad-10-314CB0)](https://www.kicad.org/download/)
 [![Renovate](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fsolar-cooker-UHasselt%2Fkicad-adafruit-ds3231%2Fissues%2F2&search=currently%20has%20%28no%20open%20or%20pending%29%20branches%7C%23%23%20%28Pending%20Approval%7CAwaiting%20Schedule%7CRate-Limited%7CErrored%7COpen%29&replace=%241%242&label=renovate&logo=renovatebot)](https://github.com/solar-cooker-UHasselt/kicad-adafruit-ds3231/issues/2)
 
-A breakout board for the DS3231, a precision real-time clock with a built-in
-temperature-compensated crystal and a CR1220 coin cell that keeps the time without
-power. It is a KiCad 10 port of
+A breakout board for the DS3231M, a precision real-time clock with a built-in
+temperature-compensated MEMS resonator and a CR1220 coin cell that keeps the time
+without power. It is a KiCad 10 port of
 [Adafruit's DS3231 breakout](https://github.com/adafruit/Adafruit-DS3231-Precision-RTC-Breakout-PCB),
 originally drawn in Eagle.
 
