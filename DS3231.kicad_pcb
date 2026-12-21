@@ -263,14 +263,15 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOIC*7.5x10.3mm*P1.27mm*")
 		(path "/3af2efc1-b893-46ec-992b-76a6ab4d6726")
 		(sheetname "/")
 		(sheetfile "DS3231.kicad_sch")
 		(units
 			(unit
 				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "8" "16" "15" "14" "13" "12" "11" "10"
-					"9"
+				(pins "16" "15" "4" "2" "14" "5" "6" "7" "8" "9" "10" "11" "12" "13"
+					"1" "3"
 				)
 			)
 		)
@@ -476,7 +477,7 @@
 			(roundrect_rratio 0.25)
 			(net "/32KHZ")
 			(pinfunction "32KHZ_1")
-			(pintype "passive")
+			(pintype "open_collector")
 			(uuid "c5629255-ebe2-49d3-b92e-e62a99f4c163")
 		)
 		(pad "2" smd roundrect
@@ -486,7 +487,7 @@
 			(roundrect_rratio 0.25)
 			(net "3.3V")
 			(pinfunction "VCC_2")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "366f24a4-6b45-4aba-8b4f-80dbb1d2acdd")
 		)
 		(pad "3" smd roundrect
@@ -495,8 +496,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SQW")
-			(pinfunction "SQW/INT_3")
-			(pintype "passive")
+			(pinfunction "~{INT}/SQW_3")
+			(pintype "open_collector")
 			(uuid "85f884b9-d164-433a-a850-5de659ec7f85")
 		)
 		(pad "4" smd roundrect
@@ -505,8 +506,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/~{RTC_RST}")
-			(pinfunction "/RST_4")
-			(pintype "passive")
+			(pinfunction "~{RST}_4")
+			(pintype "bidirectional")
 			(uuid "9d06e88a-b2d8-445b-817e-b2cd4d4b5d81")
 		)
 		(pad "5" smd roundrect
@@ -596,7 +597,7 @@
 			(roundrect_rratio 0.25)
 			(net "GND")
 			(pinfunction "GND_13")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "25f4b626-3f73-43a0-98dc-c69dbdd04f37")
 		)
 		(pad "14" smd roundrect
@@ -606,7 +607,7 @@
 			(roundrect_rratio 0.25)
 			(net "/VBAT")
 			(pinfunction "VBAT_14")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "cca39ac1-6075-49fd-8efc-0c58c2b0112f")
 		)
 		(pad "15" smd roundrect
@@ -616,7 +617,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SDA")
 			(pinfunction "SDA_15")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "7e90fb6e-a13b-4923-974e-1dd9c0d19e79")
 		)
 		(pad "16" smd roundrect
@@ -626,7 +627,7 @@
 			(roundrect_rratio 0.25)
 			(net "/SCL")
 			(pinfunction "SCL_16")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "a7fec476-a4eb-49fb-9e59-5a87769211d1")
 		)
 		(embedded_fonts no)
