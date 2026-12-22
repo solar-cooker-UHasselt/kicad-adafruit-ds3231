@@ -2623,7 +2623,7 @@
 				)
 			)
 		)
-		(property "Description" "BATT RETAIN COIN 1 CELL PC PIN"
+		(property "Description" "BATTERY RETAINER COIN 12MM SMD"
 			(at 184.15 106.68 0)
 			(hide yes)
 			(show_name no)
