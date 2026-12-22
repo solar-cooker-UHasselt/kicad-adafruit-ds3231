@@ -237,7 +237,7 @@
 				)
 			)
 		)
-		(property "SPN" "DS3231M+TRLTR-ND"
+		(property "SPN" "DS3231M+TRLCT-ND"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
