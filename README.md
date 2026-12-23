@@ -82,6 +82,13 @@ The board is Adafruit's design, by Limor Fried/Ladyada for Adafruit Industries
 ([PCB source](https://github.com/adafruit/Adafruit-DS3231-Precision-RTC-Breakout-PCB)).
 The KiCad 10 port is by Lowie Van Vyve for the UHasselt solar cooker project.
 
+Changes from Adafruit's design:
+
+- Converted from Eagle to KiCad 10, with the layout rerouted and our logo added
+- The DS3231M (U1) instead of the DS3231
+- Its pins 5 to 12 connected to ground
+- A Keystone 3000 battery holder (BT1)
+
 Adafruit invests time and resources providing this open source design. Please support
 Adafruit and open-source hardware by purchasing products from
 [Adafruit](https://www.adafruit.com).
