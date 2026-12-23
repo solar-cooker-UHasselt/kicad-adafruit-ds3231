@@ -20,6 +20,8 @@ files on the microSD card.
 - [Board page](https://solar-cooker-uhasselt.github.io/kicad-adafruit-ds3231/): 3D
   renders, drawings, schematic and board PDF, interactive BOM and the BOM CSV for
   Eurocircuits, rebuilt by CI on every push to `main`
+- [Past orders](https://github.com/solar-cooker-UHasselt/kicad-adafruit-ds3231/releases): the files of
+  each version we ordered
 - [PCB source](https://github.com/adafruit/Adafruit-DS3231-Precision-RTC-Breakout-PCB):
   Adafruit's Eagle files
 - [Adafruit guide](https://learn.adafruit.com/adafruit-ds3231-precision-rtc-breakout):
